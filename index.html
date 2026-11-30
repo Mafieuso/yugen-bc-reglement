@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Règlement · Yugen | Black Clover</title>
+<meta name="description" content="Le règlement officiel du serveur Yugen | Black Clover.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <img class="emblem" src="logo.png" alt="Logo de la communauté Yugen" width="170" height="170">
+  <p class="eyebrow">Yugen · Black Clover</p>
+  <h1>Règlement du Serveur</h1>
+  <p class="lead">Un seul grimoire de lois, pour tous les mages. En rejoignant le serveur, vous vous engagez à le respecter.</p>
+  <div class="actions">
+    <a class="btn primary" href="#general">Lire le règlement</a>
+    <a class="btn" href="https://discord.gg/vwkUmWKzW5" target="_blank" rel="noopener">Rejoindre le Discord</a>
+    <button class="btn" id="copy-ip" data-ip="185.29.166.215:27025">Copier l'IP du serveur</button>
+  </div>
+</header>
+
+<div class="toolbar">
+  <input id="search" type="search" placeholder="Rechercher une règle (ex : relève, props, NLR)…" aria-label="Rechercher une règle">
+  <label class="toggle"><input type="checkbox" id="only-new"> Nouveautés seulement</label>
+</div>
+
+<div class="layout">
+<nav class="sommaire" aria-label="Sommaire">
+  <a href="#general">I. Règlement général</a>
+  <a href="#rp">II. Notions RP</a>
+  <a href="#combats">III. Combats &amp; puissance</a>
+  <a href="#grades">IV. Grades &amp; factions</a>
+  <a href="#releve">V. Captures &amp; relèves</a>
+  <a href="#ck">VI. CK · RPK</a>
+  <a href="#liens">Liens utiles</a>
+</nav>
+
+<main>
+<p id="empty" hidden>Aucune règle ne correspond à votre recherche.</p>
+
+<!-- ============ I. GÉNÉRAL ============ -->
+<section id="general" data-num="1">
+  <h2><span>Chapitre I</span>Règlement général</h2>
+
+  <article>
+    <h3>Comportement et respect</h3>
+    <ul class="rules">
+      <li>Les insultes portant sur les parents, le sexe, les croyances, ou toute autre atteinte personnelle sont strictement interdites.</li>
+      <li>Les propos homophobes, transphobes, misogynes, sexuellement déplacés, ainsi que toute forme de harcèlement sont intolérables.</li>
+      <li>Les <code>/advert</code> et <code>/com</code> doivent être utilisés uniquement dans un cadre roleplay et dans le respect de tous.</li>
+      <li>Il est interdit de provoquer ou d'insulter dans le chat hors RP en réponse à une action.</li>
+    </ul>
+    <p class="note warn new">Pour ces quatre règles : des sanctions pouvant aller jusqu'au bannissement permanent peuvent être appliquées sans discussion. Tout conflit HRP doit être traité via un ticket, pas dans le chat.</p>
+  </article>
+
+  <article>
+    <h3>Utilisation du matériel et du jeu</h3>
+    <ul class="rules">
+      <li>Le PhysicGun ne doit être utilisé que pour déplacer des objets ou entités.<small>Pointer des personnes ou des lieux avec est interdit.</small></li>
+      <li class="new">La création d'un marché noir (vente d'argent, gemmes, coupons contre argent réel) est strictement prohibée.<em class="sanction">Ban permanent + wipe des items</em></li>
+      <li class="new">Le transport de joueurs (assis sur la tête) n'est autorisé que pour un RP blessé ou assommé (ex : capture, soin) et pour la formation d'un nouveau joueur.<em class="sanction">Warn</em></li>
+      <li class="new">Les skins de petite taille sont interdits en combat, mais tolérés au QG ou en RP civil.<em class="sanction">Warn</em></li>
+      <li class="new">Les noms RP ne doivent pas contenir de jeux de mots, ni faire référence à la politique ou à la religion.<em class="sanction">Warn + changement de nom obligatoire</em></li>
+      <li class="new">Il est interdit d'utiliser les noms des personnages du manga Black Clover pour vos personnages RP.<em class="sanction">Warn + changement de nom obligatoire</em></li>
+      <li class="new">Il est possible de porter quelqu'un seulement si aucun adversaire n'est sur la zone, et uniquement pour : le relever afin de le capturer, avec validation (voir <a href="#releve">Captures &amp; relèves</a>), ou le transporter afin de lui proposer une scène médicale.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Communication et tickets</h3>
+    <ul class="rules">
+      <li class="new">Les tickets inutiles ou vides (ex : « viens », « stp admin ») sont interdits.<small>La politesse et le respect sont de rigueur : le staff est en droit de refuser un ticket et de vous demander de le reformuler correctement.</small></li>
+      <li class="new">Il est interdit de demander l'intervention d'une personne précise du staff, ou de refuser le membre du staff qui a accepté votre ticket pour en demander un autre.</li>
+      <li>Les membres du staff peuvent traiter n'importe quel ticket.</li>
+      <li>Insulter ou couper la parole à un staff est strictement interdit.<small>Si un staff abuse, contactez un SuperAdmin via Discord.</small></li>
+      <li>Une fois un ticket terminé, sa sanction ne doit pas être contestée en OOC.<small>Pour tout désaccord, faites une demande d'abus d'admin ou de dé-warn.</small></li>
+      <li>Les soundboards, modificateurs de voix et spams vocaux sont interdits.<small>Utilisation autorisée uniquement sur validation d'un staff, dans un but RP.</small></li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Action RP</h3>
+    <ul class="rules">
+      <li class="new">Toute action physique doit être effectuée via <code>/me</code> (ex : <code>/me retire le grimoire de la personne</code>) et non à l'oral.<small>Dans le cas contraire, l'action ne sera pas prise en compte.</small></li>
+      <li>L'érotisme et le roleplay sexuel sont totalement interdits sur le serveur.</li>
+      <li>Le streamstalk (regarder un stream pour obtenir un avantage) est interdit.<em class="sanction">Ban de 2 h minimum</em></li>
+      <li>Le parkour sur des zones inaccessibles (toits, arbres, etc.) est interdit hors event.</li>
+      <li>Il est interdit de « fermer une zone » sans l'autorisation d'un SuperAdmin minimum.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Duel et pouvoirs</h3>
+    <ul class="rules">
+      <li>Un duel n'a lieu que si les deux joueurs sont d'accord pour le commencer.</li>
+      <li class="new">Il n'existe pas de combat amical : tout combat comporte ses risques et ses conséquences, même si la personne vous a dupé.</li>
+      <li>Aucune aide extérieure n'est autorisée avant, pendant ou après un duel, sauf ordre contraire d'un gérant de faction.</li>
+      <li class="new">Les pouvoirs passifs nécessitent un suivi RP via un ticket sur le Discord, afin qu'un SuperAdmin ou un Responsable témoigne de la légitimité de leur activation lors d'une scène susceptible d'être contestée.<em class="sanction">Sinon, interdiction d'utiliser ce pouvoir</em></li>
+      <li>Échanger des gemmes contre des points de capture est strictement interdit.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Divers</h3>
+    <ul class="rules">
+      <li>Les fondateurs se réservent le droit de supprimer un skin ou d'appliquer une sanction en cas d'infraction.</li>
+      <li>Les sanctions peuvent aller d'un simple avertissement à un bannissement permanent, selon la gravité des faits.</li>
+      <li>La publicité est totalement interdite, que ce soit par message Discord, dans les salons vocaux ou via un partage d'écran sur nos serveurs.</li>
+      <li class="new">Dans le donjon, le non-respect des règles concernant le RP est toléré.</li>
+    </ul>
+  </article>
+</section>
+
+<!-- ============ II. RP ============ -->
+<section id="rp" data-num="2">
+  <h2><span>Chapitre II</span>Notions RP</h2>
+  <p class="intro">Le RolePlay repose sur le respect, la cohérence et le fair-play. Chaque joueur incarne un personnage vivant dans l'univers de Black Clover, avec ses émotions, ses limites et sa logique propre. <strong>Le but n'est pas de gagner, mais de vivre une histoire cohérente et immersive, pour vous et pour les autres.</strong></p>
+
+  <article>
+    <h3>Comportement RP</h3>
+    <ul class="rules">
+      <li>Restez fair-play : jouez pour le plaisir collectif, pas pour la victoire personnelle.<small>Exemple : interdit de bloquer une faction dans son QG sans raison RP valable.</small></li>
+      <li>Le HRP (hors RolePlay) doit être limité au strict nécessaire.<small>Aucun HRP vocal pendant une scène RP.</small></li>
+      <li>Ne cherchez pas à provoquer ou humilier un autre joueur : le respect prime toujours sur le jeu.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Infractions RP</h3>
+    <ul class="rules">
+      <li><b>FreeKill</b> : tuer un joueur sans raison RP valable.<small>Toute mise à mort doit être justifiée par un contexte RP clair (combat, trahison, défense…).</small></li>
+      <li><b>NLR (New Life Rule)</b> : revenir sur les lieux de sa mort ou reprendre connaissance des événements de son ancienne vie.<small>Quand vous mourez, votre personnage oublie ce qu'il a vécu avant.</small></li>
+      <li><b>NoFearRP</b> : ignorer la peur ou le danger.<small>Exemples : attaquer un joueur beaucoup plus puissant (Empereur Mage), rester face à un ennemi supérieur sans raison RP valable.</small></li>
+      <li><b>Metagaming</b> : utiliser des informations hors RP (interface, chat, stream, Discord…) pour influencer le RP.<small>« Je vois son pseudo au-dessus de sa tête donc je le reconnais » : interdit.</small></li>
+      <li><b>FreePunch</b> : frapper un joueur sans raison RP.<small>Toute action physique doit être décrite via un /me.</small></li>
+      <li><b>TeamKill</b> : tuer un membre de sa propre faction sans justification RP.<small>Les trahisons ou duels internes doivent être validés par un staff.</small></li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Abus de props et exploits</h3>
+    <ul class="rules">
+      <li><b>UseBug</b> : interdiction totale d'utiliser des bugs du jeu pour obtenir un avantage.</li>
+      <li><b>Auto-click</b> : interdiction d'utiliser un logiciel tiers pour éviter de passer AFK ou pour miner.</li>
+      <li><b>PropsBoost</b> : interdit de placer un props pour sauter ou grimper sur une zone inaccessible.</li>
+      <li><b>PropsBlock</b> : interdit de bloquer une entrée ou un passage avec des props.</li>
+      <li><b>PropsFly</b> : interdit d'utiliser des props pour voler ou se déplacer rapidement.</li>
+    </ul>
+  </article>
+</section>
+
+<!-- ============ III. COMBATS ============ -->
+<section id="combats" data-num="3">
+  <h2><span>Chapitre III</span>Combats &amp; puissance</h2>
+  <p class="intro">Les combats RP doivent toujours respecter la cohérence, le fair-play et le Fear RP. Un combat n'est jamais un simple affrontement mécanique : il s'inscrit dans une logique RP claire.</p>
+
+  <article>
+    <h3>NLR · New Life Rule</h3>
+    <p class="intro">Après être tombé au combat :</p>
+    <ul class="rules">
+      <li>Interdiction de revenir sur les lieux de votre mort.</li>
+      <li>Interdiction de reprendre ou d'utiliser les informations liées à cette scène.</li>
+      <li>Interdiction de participer à la même action RP.</li>
+      <li class="new">Obligation de se diriger vers la médicale pour essayer d'avoir une scène.</li>
+      <li>Délais : <b>10 minutes</b> si vous effectuez une scène médicale RP, <b>30 minutes</b> si aucune scène médicale n'est jouée.</li>
+      <li class="new">Vous ne pouvez en aucun cas retourner sur la zone tant que le combat n'est pas terminé, et il est obligatoire d'aller à la médicale.<em class="sanction">Mort RP / RPK, et potentiellement un warn</em></li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Fear RP</h3>
+    <ul class="rules">
+      <li>Vous devez toujours jouer la peur face à une menace crédible et supérieure.<small>Fuir face à une personne beaucoup plus puissante, se rendre lorsque toute résistance est illogique, ne pas provoquer un haut gradé sans justification RP valable.</small></li>
+      <li>Ignorer le Fear RP est considéré comme une faute grave.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Équivalence de puissance</h3>
+    <p class="intro">Ces équivalences servent à déterminer quand un combat est crédible.</p>
+    <div class="table"><table>
+      <tr><td>2 Faibles</td><td>valent</td><td>1 Fort</td></tr>
+      <tr><td>2 Forts</td><td>valent</td><td>1 Puissant</td></tr>
+      <tr><td>2 Puissants</td><td>valent</td><td>1 Très Puissant</td></tr>
+      <tr><td>2 Très Puissants</td><td>valent</td><td>1 Surpuissant</td></tr>
+      <tr><td>2 Surpuissants</td><td>valent</td><td>1 Dangereux</td></tr>
+      <tr><td>2 Dangereux</td><td>valent</td><td>1 Très Dangereux</td></tr>
+    </table></div>
+    <ul class="rules">
+      <li>Triade, Conseiller, Empereur Mage : aucune équivalence possible, la fuite est obligatoire.</li>
+      <li class="new">À partir de l'aura Surpuissante, vous êtes soumis à la règle du Risque et Péril : un dossier RPK peut être monté contre vous ; en cas de NoFear majeur, vous pouvez être RPK à l'instant où vous tombez.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Limites des hauts gradés par zone</h3>
+    <ul class="rules">
+      <li>Zone dangereuse : 2 Dangereux maximum.</li>
+      <li>Zone très dangereuse : 1 Très Dangereux maximum.</li>
+      <li>Triade et Empereur Mage : sorties déconseillées.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Restrictions en combat</h3>
+    <ul class="rules">
+      <li>Interdiction d'effectuer des animations (danse, rire, emotes…) en combat.</li>
+      <li class="new">Interdiction de passer un portail pendant un combat ou après avoir été touché.</li>
+      <li class="new">Le passage de portail est autorisé uniquement après 5 minutes sans aucun contact dans la zone de combat.</li>
+      <li>Interdiction d'utiliser le balai lors d'un combat.</li>
+      <li>Les magies qui permettent de voler ne doivent pas servir à atteindre des hauteurs inaccessibles sans elles (montagnes, maisons).</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Capture de points</h3>
+    <ul class="rules">
+      <li>Minimum 2 joueurs pour capturer un point.</li>
+      <li>Maximum 6 joueurs par patrouille.</li>
+      <li>Les captures de mines de la faction adverse durent au maximum 1 h par jour (remise à zéro à chaque reboot).</li>
+      <li>Renforts autorisés uniquement s'ils sont justifiés RP (effectif réduit, présence d'un haut rang).</li>
+      <li class="new">Il est autorisé de fortifier un point déjà possédé, à condition de laisser une entrée et une sortie, avec l'accord d'un SuperAdmin ou d'un Responsable Serveur.</li>
+      <li class="new">Les zones doivent être capturées dans un ordre précis : de la plus proche de votre faction à la plus proche de la faction adverse.</li>
+      <li class="new">La zone lave est capturable exclusivement par les hauts gradés (Vice-Capitaine et Archonte minimum).</li>
+      <li class="new">2 drapeaux peuvent être capturés en même temps par zone, sauf la zone Hadge où 3 drapeaux sont autorisés.</li>
+      <li class="new">Les hauts gradés ne peuvent pas capturer la zone collée à la faction adverse.</li>
+    </ul>
+  </article>
+</section>
+
+<!-- ============ IV. GRADES ============ -->
+<section id="grades" data-num="4">
+  <h2><span>Chapitre IV</span>Grades &amp; factions</h2>
+
+  <article>
+    <h3>Hiérarchie des grades</h3>
+    <p class="label">Bas gradés</p>
+    <ol class="ladder"><li>Faible</li><li>Fort</li><li>Puissant</li><li>Très Puissant</li><li>Surpuissant</li></ol>
+    <p class="label">Hauts gradés</p>
+    <ol class="ladder high"><li>Dangereux</li><li>Très Dangereux</li><li>Conseiller / Triade / Empereur Mage</li></ol>
+  </article>
+
+  <article>
+    <h3>Transfert de faction (trahison)</h3>
+    <ul class="rules">
+      <li>Tout transfert doit être validé par le Responsable RolePlay via un ticket Discord.</li>
+    </ul>
+    <div class="table"><table>
+      <tr><th>Grade actuel</th><th>Perte</th></tr>
+      <tr><td>Faible / Fort</td><td>−1 grade</td></tr>
+      <tr><td>Puissant / Très Puissant</td><td>−1 grade</td></tr>
+      <tr><td>Surpuissant</td><td>−2 grades</td></tr>
+      <tr class="new"><td>Dangereux / Très Dangereux</td><td>Décision du Responsable RolePlay</td></tr>
+    </table></div>
+  </article>
+
+  <article>
+    <h3>Double RP des hauts gradés</h3>
+    <ul class="rules">
+      <li class="new">Les hauts gradés sont autorisés au double RP avec un personnage Très Puissant, hors effectif du clan ou de la compagnie, sans impact sur le RP.</li>
+      <li class="new">Les sanctions sont partagées avec votre personnage principal.<small>Exemple : si votre personnage secondaire est CK, votre personnage principal sera RPK.</small></li>
+      <li class="new">Si votre personnage principal meurt ou est rétrogradé, votre personnage secondaire revient au rang initial.</li>
+      <li class="new">Si vous êtes davantage investi sur votre personnage secondaire, votre personnage principal sera rétrogradé.</li>
+    </ul>
+  </article>
+</section>
+
+<!-- ============ V. RELÈVE ============ -->
+<section id="releve" data-num="5">
+  <h2><span>Chapitre V</span>Captures &amp; relèves</h2>
+
+  <article>
+    <h3>Autorisation de relève (staff)</h3>
+    <div class="table"><table>
+      <tr><th>Grade de la cible</th><th>Staff requis</th></tr>
+      <tr><td>Faible à Puissant</td><td>Admin ou Animateur</td></tr>
+      <tr><td>Très Puissant et Surpuissant</td><td>SuperAdmin</td></tr>
+      <tr><td>Dangereux à Empereur Mage et Triade</td><td>Responsable Serveur ou plus</td></tr>
+    </table></div>
+    <p class="note warn">Une relève n'est jamais automatique et doit toujours être justifiée RP.</p>
+  </article>
+
+  <article>
+    <h3>Conditions</h3>
+    <ul class="rules">
+      <li>Toute relève ou capture doit être justifiée par une raison RP valable (mission, enquête, etc.).</li>
+      <li>Aucune relève ne peut être effectuée sans objectif clair et cohérent.</li>
+      <li class="new">Interdiction de relever quelqu'un pendant un combat, ou sans l'accord d'un staff.</li>
+      <li>Chaque capture a un objectif clair et unique : <b>prise d'informations</b>, ou <b>torture, blessures, conséquences graves (CKT)</b>.</li>
+      <li class="new">Une capture à des fins de prise d'informations n'autorise pas les scènes de CK, de torture ou de blessures graves (CKT), à condition que la personne joue correctement son Fear et qu'un ticket CKT ait été ouvert au préalable.</li>
+      <li>Pour des actions graves (torture, blessures, CK / RPK), une capture distincte est obligatoire et doit être validée via un ticket RPK sur Discord.</li>
+      <li>À partir du rang Très Puissant, si votre personnage est relevé 3 fois, la 3ᵉ relève peut entraîner un RPK, sauf si un arrangement est trouvé pendant la scène.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Équivalence d'aura</h3>
+    <ul class="rules">
+      <li>Une aura inférieure peut relever un personnage supérieur dans un cadre RP cohérent.<small>Exemple : un Très Puissant peut relever un Surpuissant pour éviter le Safe RP.</small></li>
+      <li class="new">Un haut gradé Très Dangereux peut relever un bas gradé en cas de gros manquement RP, pour un CKT (1 h maximum).<small>Dans le prolongement, un RPK est possible uniquement via un ticket RPK.</small></li>
+    </ul>
+  </article>
+</section>
+
+<!-- ============ VI. CK / RPK ============ -->
+<section id="ck" data-num="6">
+  <h2><span>Chapitre VI</span>CK · RPK</h2>
+
+  <article>
+    <h3>CK · Character Kill</h3>
+    <p class="intro">Mort définitive du personnage <strong>en RP</strong>.</p>
+    <p class="label">Autorisé uniquement dans ces cas</p>
+    <ul class="rules">
+      <li>Manque de respect mineur répété du règlement de faction.</li>
+      <li>Trahison RP (divulgation d'informations de faction, changement Clover → Spade ou inversement).</li>
+      <li>Perte d'un duel à mort ou de succession avec enjeux de CK clairement annoncés.</li>
+      <li>Attaque injustifiée d'un civil (Clover).</li>
+      <li>Passage volontaire dans un portail Spade en tant que Cloverien, ou inversement.</li>
+    </ul>
+    <p class="label">Conséquences</p>
+    <ul class="rules">
+      <li>Le nom du personnage devient inutilisable.</li>
+      <li>Création d'un nouveau personnage avec une nouvelle histoire.</li>
+    </ul>
+    <p class="label">Conditions</p>
+    <ul class="rules">
+      <li class="new">Autorisation d'un Admin minimum.</li>
+      <li>Raison RP valable (jamais HRP).</li>
+      <li>Réalisé uniquement dans le cadre d'une action RP encadrée.</li>
+      <li>Peut être contesté auprès d'un Responsable Serveur minimum.</li>
+      <li class="new">Aura maximum : Puissant.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>RPK · RolePlay Kill</h3>
+    <p class="intro">Mort définitive du personnage <strong>en RP et HRP</strong>.</p>
+    <p class="label">Autorisé uniquement dans ces cas</p>
+    <ul class="rules">
+      <li>Manque de respect grave du règlement de faction et/ou de ses supérieurs.</li>
+      <li>Perte d'un duel à mort ou de succession avec enjeux de RPK clairement annoncés.</li>
+      <li>Trahison majeure RP (élimination de confrères, vol de documents inRP transmis à la faction adverse).</li>
+      <li>Divulgation d'informations sensibles concernant des hauts gradés (Spade / Clover).</li>
+      <li class="new">Entrée volontaire et injustifiée dans la faction adverse.</li>
+      <li class="new">Application de la règle du Risque et Péril (valable uniquement avec un écart de 2 grades maximum, gérants de faction exclus).</li>
+    </ul>
+    <p class="label">Conséquences</p>
+    <ul class="rules">
+      <li>Le nom du personnage devient inutilisable.</li>
+      <li>Création d'un nouveau personnage sans aucune connaissance conservée.</li>
+      <li>Perte des whitelists de la faction.</li>
+      <li>Reprise au rang de base.<small>Exemple : RPK en Triade → retour Apprenti.</small></li>
+    </ul>
+    <p class="label">Conditions</p>
+    <ul class="rules">
+      <li class="new">Autorisation d'un SuperAdmin minimum.</li>
+      <li>Raison RP valable.</li>
+      <li>Réalisé uniquement lors d'un mini-event ou d'un event encadré.</li>
+      <li>Contestable uniquement auprès d'un Responsable Serveur ou d'un Fondateur.</li>
+    </ul>
+  </article>
+
+  <article class="hard">
+    <h3>HARD RPK</h3>
+    <p class="intro">Entraîne automatiquement :</p>
+    <ul class="rules">
+      <li>Retrait de tous les items et runes.</li>
+      <li>Retrait de tous les niveaux.</li>
+      <li>Mort définitive du personnage.</li>
+      <li>Retrait de toutes les whitelists.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Règles générales CK / RPK</h3>
+    <ul class="rules">
+      <li>Toute action de CK ou RPK doit être réaliste, justifiée et encadrée par un staff.</li>
+      <li>Les CK et RPK ne doivent jamais être motivés par des raisons HRP ou personnelles.</li>
+      <li>Toute contestation doit passer par les procédures officielles.</li>
+      <li>Le staff se réserve le droit de modifier, annuler ou adapter une décision pour préserver l'équilibre RP.</li>
+    </ul>
+  </article>
+</section>
+
+<!-- ============ LIENS ============ -->
+<section id="liens" class="static">
+  <h2><span>Annexe</span>Liens utiles</h2>
+  <div class="links">
+    <a href="https://discord.gg/vwkUmWKzW5" target="_blank" rel="noopener"><b>Discord principal</b>Annonces, discussions et support</a>
+    <a href="https://discord.gg/4RwquQDHNe" target="_blank" rel="noopener"><b>Discord Clover</b>Faction Clover</a>
+    <a href="https://discord.gg/9hHEb7FFHt" target="_blank" rel="noopener"><b>Discord Spade</b>Faction Spade</a>
+    <a href="https://yugenbc.fr/" target="_blank" rel="noopener"><b>Boutique Yugen</b>Objets, runes et avantages</a>
+  </div>
+  <p class="ip">IP du serveur : <code>185.29.166.215:27025</code></p>
+</section>
+
+<footer>
+  <p>En rejoignant le serveur, vous acceptez l'ensemble de ces règles. Le staff se réserve le droit de les modifier à tout moment pour le bon fonctionnement du serveur.</p>
+</footer>
+</main>
+</div>
+
+<a class="top" href="#" aria-label="Retour en haut">↑</a>
+<script src="script.js"></script>
+</body>
+</html>
