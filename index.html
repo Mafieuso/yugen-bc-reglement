@@ -25,20 +25,17 @@
 </header>
 
 <div class="toolbar">
+  <nav class="tabs" aria-label="Chapitres">
+    <a href="#general"><i>⚖️</i>Général</a>
+    <a href="#rp"><i>🎭</i>Notions RP</a>
+    <a href="#combats"><i>⚔️</i>Combats</a>
+    <a href="#grades"><i>🏰</i>Grades</a>
+    <a href="#releve"><i>🪢</i>Relèves</a>
+    <a href="#ck"><i>☠️</i>CK · RPK</a>
+    <a href="#liens"><i>🔗</i>Liens</a>
+  </nav>
   <input id="search" type="search" placeholder="Rechercher une règle (ex : relève, props, NLR)…" aria-label="Rechercher une règle">
-  <label class="toggle"><input type="checkbox" id="only-new"> Nouveautés seulement</label>
 </div>
-
-<div class="layout">
-<nav class="sommaire" aria-label="Sommaire">
-  <a href="#general">I. Règlement général</a>
-  <a href="#rp">II. Notions RP</a>
-  <a href="#combats">III. Combats &amp; puissance</a>
-  <a href="#grades">IV. Grades &amp; factions</a>
-  <a href="#releve">V. Captures &amp; relèves</a>
-  <a href="#ck">VI. CK · RPK</a>
-  <a href="#liens">Liens utiles</a>
-</nav>
 
 <main>
 <p id="empty" hidden>Aucune règle ne correspond à votre recherche.</p>
@@ -48,7 +45,7 @@
   <h2><span>Chapitre I</span>Règlement général</h2>
 
   <article>
-    <h3>Comportement et respect</h3>
+    <h3><span class="ico" aria-hidden="true">🗣️</span>Comportement et respect</h3>
     <ul class="rules">
       <li>Les insultes portant sur les parents, le sexe, les croyances, ou toute autre atteinte personnelle sont strictement interdites.</li>
       <li>Les propos homophobes, transphobes, misogynes, sexuellement déplacés, ainsi que toute forme de harcèlement sont intolérables.</li>
@@ -59,7 +56,7 @@
   </article>
 
   <article>
-    <h3>Utilisation du matériel et du jeu</h3>
+    <h3><span class="ico" aria-hidden="true">🔧</span>Utilisation du matériel et du jeu</h3>
     <ul class="rules">
       <li>Le PhysicGun ne doit être utilisé que pour déplacer des objets ou entités.<small>Pointer des personnes ou des lieux avec est interdit.</small></li>
       <li class="new">La création d'un marché noir (vente d'argent, gemmes, coupons contre argent réel) est strictement prohibée.<em class="sanction">Ban permanent + wipe des items</em></li>
@@ -72,7 +69,7 @@
   </article>
 
   <article>
-    <h3>Communication et tickets</h3>
+    <h3><span class="ico" aria-hidden="true">💬</span>Communication et tickets</h3>
     <ul class="rules">
       <li class="new">Les tickets inutiles ou vides (ex : « viens », « stp admin ») sont interdits.<small>La politesse et le respect sont de rigueur : le staff est en droit de refuser un ticket et de vous demander de le reformuler correctement.</small></li>
       <li class="new">Il est interdit de demander l'intervention d'une personne précise du staff, ou de refuser le membre du staff qui a accepté votre ticket pour en demander un autre.</li>
@@ -84,7 +81,7 @@
   </article>
 
   <article>
-    <h3>Action RP</h3>
+    <h3><span class="ico" aria-hidden="true">🎬</span>Action RP</h3>
     <ul class="rules">
       <li class="new">Toute action physique doit être effectuée via <code>/me</code> (ex : <code>/me retire le grimoire de la personne</code>) et non à l'oral.<small>Dans le cas contraire, l'action ne sera pas prise en compte.</small></li>
       <li>L'érotisme et le roleplay sexuel sont totalement interdits sur le serveur.</li>
@@ -95,7 +92,7 @@
   </article>
 
   <article>
-    <h3>Duel et pouvoirs</h3>
+    <h3><span class="ico" aria-hidden="true">✨</span>Duel et pouvoirs</h3>
     <ul class="rules">
       <li>Un duel n'a lieu que si les deux joueurs sont d'accord pour le commencer.</li>
       <li class="new">Il n'existe pas de combat amical : tout combat comporte ses risques et ses conséquences, même si la personne vous a dupé.</li>
@@ -106,7 +103,7 @@
   </article>
 
   <article>
-    <h3>Divers</h3>
+    <h3><span class="ico" aria-hidden="true">📜</span>Divers</h3>
     <ul class="rules">
       <li>Les fondateurs se réservent le droit de supprimer un skin ou d'appliquer une sanction en cas d'infraction.</li>
       <li>Les sanctions peuvent aller d'un simple avertissement à un bannissement permanent, selon la gravité des faits.</li>
@@ -122,7 +119,7 @@
   <p class="intro">Le RolePlay repose sur le respect, la cohérence et le fair-play. Chaque joueur incarne un personnage vivant dans l'univers de Black Clover, avec ses émotions, ses limites et sa logique propre. <strong>Le but n'est pas de gagner, mais de vivre une histoire cohérente et immersive, pour vous et pour les autres.</strong></p>
 
   <article>
-    <h3>Comportement RP</h3>
+    <h3><span class="ico" aria-hidden="true">🤝</span>Comportement RP</h3>
     <ul class="rules">
       <li>Restez fair-play : jouez pour le plaisir collectif, pas pour la victoire personnelle.<small>Exemple : interdit de bloquer une faction dans son QG sans raison RP valable.</small></li>
       <li>Le HRP (hors RolePlay) doit être limité au strict nécessaire.<small>Aucun HRP vocal pendant une scène RP.</small></li>
@@ -131,7 +128,7 @@
   </article>
 
   <article>
-    <h3>Infractions RP</h3>
+    <h3><span class="ico" aria-hidden="true">⛔</span>Infractions RP</h3>
     <ul class="rules">
       <li><b>FreeKill</b> : tuer un joueur sans raison RP valable.<small>Toute mise à mort doit être justifiée par un contexte RP clair (combat, trahison, défense…).</small></li>
       <li><b>NLR (New Life Rule)</b> : revenir sur les lieux de sa mort ou reprendre connaissance des événements de son ancienne vie.<small>Quand vous mourez, votre personnage oublie ce qu'il a vécu avant.</small></li>
@@ -143,7 +140,7 @@
   </article>
 
   <article>
-    <h3>Abus de props et exploits</h3>
+    <h3><span class="ico" aria-hidden="true">🧱</span>Abus de props et exploits</h3>
     <ul class="rules">
       <li><b>UseBug</b> : interdiction totale d'utiliser des bugs du jeu pour obtenir un avantage.</li>
       <li><b>Auto-click</b> : interdiction d'utiliser un logiciel tiers pour éviter de passer AFK ou pour miner.</li>
@@ -160,7 +157,7 @@
   <p class="intro">Les combats RP doivent toujours respecter la cohérence, le fair-play et le Fear RP. Un combat n'est jamais un simple affrontement mécanique : il s'inscrit dans une logique RP claire.</p>
 
   <article>
-    <h3>NLR · New Life Rule</h3>
+    <h3><span class="ico" aria-hidden="true">💀</span>NLR · New Life Rule</h3>
     <p class="intro">Après être tombé au combat :</p>
     <ul class="rules">
       <li>Interdiction de revenir sur les lieux de votre mort.</li>
@@ -173,7 +170,7 @@
   </article>
 
   <article>
-    <h3>Fear RP</h3>
+    <h3><span class="ico" aria-hidden="true">😨</span>Fear RP</h3>
     <ul class="rules">
       <li>Vous devez toujours jouer la peur face à une menace crédible et supérieure.<small>Fuir face à une personne beaucoup plus puissante, se rendre lorsque toute résistance est illogique, ne pas provoquer un haut gradé sans justification RP valable.</small></li>
       <li>Ignorer le Fear RP est considéré comme une faute grave.</li>
@@ -181,7 +178,7 @@
   </article>
 
   <article>
-    <h3>Équivalence de puissance</h3>
+    <h3><span class="ico" aria-hidden="true">🏆</span>Équivalence de puissance</h3>
     <p class="intro">Ces équivalences servent à déterminer quand un combat est crédible.</p>
     <div class="table"><table>
       <tr><td>2 Faibles</td><td>valent</td><td>1 Fort</td></tr>
@@ -198,7 +195,7 @@
   </article>
 
   <article>
-    <h3>Limites des hauts gradés par zone</h3>
+    <h3><span class="ico" aria-hidden="true">🗺️</span>Limites des hauts gradés par zone</h3>
     <ul class="rules">
       <li>Zone dangereuse : 2 Dangereux maximum.</li>
       <li>Zone très dangereuse : 1 Très Dangereux maximum.</li>
@@ -207,7 +204,7 @@
   </article>
 
   <article>
-    <h3>Restrictions en combat</h3>
+    <h3><span class="ico" aria-hidden="true">🚫</span>Restrictions en combat</h3>
     <ul class="rules">
       <li>Interdiction d'effectuer des animations (danse, rire, emotes…) en combat.</li>
       <li class="new">Interdiction de passer un portail pendant un combat ou après avoir été touché.</li>
@@ -218,7 +215,7 @@
   </article>
 
   <article>
-    <h3>Capture de points</h3>
+    <h3><span class="ico" aria-hidden="true">🏳️</span>Capture de points</h3>
     <ul class="rules">
       <li>Minimum 2 joueurs pour capturer un point.</li>
       <li>Maximum 6 joueurs par patrouille.</li>
@@ -238,7 +235,7 @@
   <h2><span>Chapitre IV</span>Grades &amp; factions</h2>
 
   <article>
-    <h3>Hiérarchie des grades</h3>
+    <h3><span class="ico" aria-hidden="true">👑</span>Hiérarchie des grades</h3>
     <p class="label">Bas gradés</p>
     <ol class="ladder"><li>Faible</li><li>Fort</li><li>Puissant</li><li>Très Puissant</li><li>Surpuissant</li></ol>
     <p class="label">Hauts gradés</p>
@@ -246,7 +243,7 @@
   </article>
 
   <article>
-    <h3>Transfert de faction (trahison)</h3>
+    <h3><span class="ico" aria-hidden="true">🔄</span>Transfert de faction (trahison)</h3>
     <ul class="rules">
       <li>Tout transfert doit être validé par le Responsable RolePlay via un ticket Discord.</li>
     </ul>
@@ -260,7 +257,7 @@
   </article>
 
   <article>
-    <h3>Double RP des hauts gradés</h3>
+    <h3><span class="ico" aria-hidden="true">👥</span>Double RP des hauts gradés</h3>
     <ul class="rules">
       <li class="new">Les hauts gradés sont autorisés au double RP avec un personnage Très Puissant, hors effectif du clan ou de la compagnie, sans impact sur le RP.</li>
       <li class="new">Les sanctions sont partagées avec votre personnage principal.<small>Exemple : si votre personnage secondaire est CK, votre personnage principal sera RPK.</small></li>
@@ -275,7 +272,7 @@
   <h2><span>Chapitre V</span>Captures &amp; relèves</h2>
 
   <article>
-    <h3>Autorisation de relève (staff)</h3>
+    <h3><span class="ico" aria-hidden="true">🛡️</span>Autorisation de relève (staff)</h3>
     <div class="table"><table>
       <tr><th>Grade de la cible</th><th>Staff requis</th></tr>
       <tr><td>Faible à Puissant</td><td>Admin ou Animateur</td></tr>
@@ -286,7 +283,7 @@
   </article>
 
   <article>
-    <h3>Conditions</h3>
+    <h3><span class="ico" aria-hidden="true">📋</span>Conditions</h3>
     <ul class="rules">
       <li>Toute relève ou capture doit être justifiée par une raison RP valable (mission, enquête, etc.).</li>
       <li>Aucune relève ne peut être effectuée sans objectif clair et cohérent.</li>
@@ -299,7 +296,7 @@
   </article>
 
   <article>
-    <h3>Équivalence d'aura</h3>
+    <h3><span class="ico" aria-hidden="true">🔮</span>Équivalence d'aura</h3>
     <ul class="rules">
       <li>Une aura inférieure peut relever un personnage supérieur dans un cadre RP cohérent.<small>Exemple : un Très Puissant peut relever un Surpuissant pour éviter le Safe RP.</small></li>
       <li class="new">Un haut gradé Très Dangereux peut relever un bas gradé en cas de gros manquement RP, pour un CKT (1 h maximum).<small>Dans le prolongement, un RPK est possible uniquement via un ticket RPK.</small></li>
@@ -312,7 +309,7 @@
   <h2><span>Chapitre VI</span>CK · RPK</h2>
 
   <article>
-    <h3>CK · Character Kill</h3>
+    <h3><span class="ico" aria-hidden="true">⚰️</span>CK · Character Kill</h3>
     <p class="intro">Mort définitive du personnage <strong>en RP</strong>.</p>
     <p class="label">Autorisé uniquement dans ces cas</p>
     <ul class="rules">
@@ -338,7 +335,7 @@
   </article>
 
   <article>
-    <h3>RPK · RolePlay Kill</h3>
+    <h3><span class="ico" aria-hidden="true">🩸</span>RPK · RolePlay Kill</h3>
     <p class="intro">Mort définitive du personnage <strong>en RP et HRP</strong>.</p>
     <p class="label">Autorisé uniquement dans ces cas</p>
     <ul class="rules">
@@ -366,7 +363,7 @@
   </article>
 
   <article class="hard">
-    <h3>HARD RPK</h3>
+    <h3><span class="ico" aria-hidden="true">☠️</span>HARD RPK</h3>
     <p class="intro">Entraîne automatiquement :</p>
     <ul class="rules">
       <li>Retrait de tous les items et runes.</li>
@@ -377,7 +374,7 @@
   </article>
 
   <article>
-    <h3>Règles générales CK / RPK</h3>
+    <h3><span class="ico" aria-hidden="true">⚠️</span>Règles générales CK / RPK</h3>
     <ul class="rules">
       <li>Toute action de CK ou RPK doit être réaliste, justifiée et encadrée par un staff.</li>
       <li>Les CK et RPK ne doivent jamais être motivés par des raisons HRP ou personnelles.</li>
@@ -393,8 +390,8 @@
   <div class="links">
     <a href="https://discord.gg/xZDkAmZhcu" target="_blank" rel="noopener"><b>Discord principal</b>Annonces, discussions et support</a>
     <a href="https://discord.gg/4RwquQDHNe" target="_blank" rel="noopener"><b>Discord Clover</b>Faction Clover</a>
-    <a href="https://discord.gg/9hHEb7FFHt" target="_blank" rel="noopener"><b>Discord Spade</b>Faction Spade</a>
-    <a href="https://yugenbc.fr/" target="_blank" rel="noopener"><b>Boutique Yugen</b>Objets, runes et avantages</a>
+    <a href="https://discord.gg/Nwa5qnUDDH" target="_blank" rel="noopener"><b>Discord Spade</b>Faction Spade</a>
+    <a href="https://yugenrp.com/store/bc" target="_blank" rel="noopener"><b>Boutique Yugen</b>Objets, runes et avantages</a>
   </div>
   <p class="ip">IP du serveur : <code>185.29.166.215:27025</code></p>
 </section>
@@ -403,7 +400,6 @@
   <p>En rejoignant le serveur, vous acceptez l'ensemble de ces règles. Le staff se réserve le droit de les modifier à tout moment pour le bon fonctionnement du serveur.</p>
 </footer>
 </main>
-</div>
 
 <a class="top" href="#" aria-label="Retour en haut">↑</a>
 <script src="script.js"></script>
